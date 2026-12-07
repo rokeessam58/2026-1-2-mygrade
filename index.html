@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>정기시험 목표 세우기</title>
+  <meta name="description" content="수행평가 점수를 입력하면 성취도별로 필요한 정기시험 점수를 알려줍니다.">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>✏️</text></svg>">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <header class="page-header">
+      <p class="eyebrow">2026학년도 안산해솔중학교 1학년</p>
+      <h1>정기시험 목표 세우기</h1>
+      <p class="subtitle">수행평가 점수를 입력하면, 시험에서 몇 점이 필요한지 알려줄게요 ✨</p>
+    </header>
+
+    <nav id="tabs" class="tabs" aria-label="과목 선택"></nav>
+
+    <div id="subjects"></div>
+
+    <footer>
+      <p>성취도 기준: <span id="cutoffs"></span></p>
+      <p>최종 점수는 소수점 첫째 자리에서 반올림해 성취도를 정하며(예: 89.5점 → 90점), 필요한 정기시험 점수는 올림한 값입니다.</p>
+      <p>입력한 점수는 저장되거나 전송되지 않습니다.</p>
+    </footer>
+  </main>
+
+  <!-- 결과지를 이미지로 저장할 때 사용 -->
+  <script src="https://cdn.jsdelivr.net/npm/html-to-image@1.11.11/dist/html-to-image.js"
+          integrity="sha384-UbfRVKN3/elS1r7JcK2FhmPP+KlJ4CvYwbyYD7tH+uTkbT9bNJr9eJeQ0FoFbAgz"
+          crossorigin="anonymous"></script>
+  <script src="calc.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
